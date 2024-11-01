@@ -18,6 +18,8 @@
 
 [My-Understanding-of-Important-LSNs](https://github.com/alston111111/MyBlog/wiki/My-Understanding-of-Important-LSNs)
 
+[InnoDB-TRX-MVCC](https://github.com/alston111111/MyBlog/wiki/InnoDB%E2%80%90TRX%E2%80%90MVCC)
+
 **DOING ...**
 
 An Brief Overview of ARIES
@@ -31,8 +33,6 @@ innodb_redo_log_system
 innodb_buffer_management
 
 innodb_trx_lock
-
-innodb_trx_mvcc
 
 innodb_undo_log
 
