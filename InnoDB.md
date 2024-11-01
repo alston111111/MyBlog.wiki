@@ -22,7 +22,7 @@
 
 **DOING ...**
 
-An Brief Overview of ARIES
+A Brief Overview of ARIES
 
 innodb_index_pages
 
