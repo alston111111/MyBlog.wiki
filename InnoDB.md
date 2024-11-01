@@ -4,7 +4,7 @@
 
 **DONE**
 
-[An-Brief-Overview-of-InnoDB](https://github.com/alston111111/MyBlog/wiki/An-Brief-Overview-of-InnoDB)
+[A-Brief-Overview-of-InnoDB](https://github.com/alston111111/MyBlog/wiki/A-Brief-Overview-of-InnoDB)
 
 [database__brief__000](https://github.com/alston111111/MyBlog/wiki/database__brief__000)
 
