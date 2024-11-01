@@ -1,5 +1,5 @@
 
-![recover__redo_log_LSNs__old](https://github.com/user-attachments/assets/6c069434-23a4-4664-9c23-ed7b7fcb11c5)
+![recover__redo_log_LSNs__model](https://github.com/user-attachments/assets/eae362a4-7969-4c07-b466-ba72321203eb)
 
 ```
 #### My Model of Important LSNs
