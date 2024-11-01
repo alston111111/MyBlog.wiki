@@ -1,3 +1,8 @@
+Ref:\
+[An-Brief-Overview-of-InnoDB](https://github.com/alston111111/MyBlog/wiki/An-Brief-Overview-of-InnoDB)
+
+
+```
 Abstraction:
 1. Introduction of InnoDB core modules, divided into 4 quadrants.
   个人将 InnoDB 存储引擎的核心模块划分为4个象限: 横轴 -- DATA(RM)、TRX(TM), 纵轴 -- 逻辑层、物理层;
@@ -102,5 +107,5 @@ PS: 这里的所谓"隐式"是指用户没有显式的启动一个事务，而�
 我们以一个 |包含 DML操作 + SELECT操作 的读写事务| 为例来说明各个 core modules 是如何发挥作用的.
 e.g. RW(read-write)-TRX in MySQL
 具体参考时序图~
-
+```
 END
