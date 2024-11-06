@@ -72,16 +72,22 @@ A correct state of the system should be consistent with a predefined set of rule
 上图系统运行状态在故障角度的一个周期示意图。
 
 **Faults,Error,Failure**
-`Faults` (错误/问题，更倾向于内因) ==> `Error` (错误/差错，已经造成影响) / `defect` ==> `Failures` (故障)
-需要对 Faults 进行分类，分别进行分析与处理;
-**Faults**:
-`Hard Faults` (系统/模块因此而无法提供服务，即陷入故障直到问题被修复) or
-`Soft/Transient Faults` (偶然的/并未造成严重影响的错误，系统/模块并未因此而停止工作，可以在遇到并处理之后再进行问题的修复)
 
+`Faults` (错误/问题，更倾向于内因) ==> `Error` (错误/差错，已经造成影响) / `defect` ==> `Failures` (故障)
+
+需要对 Faults 进行分类，分别进行分析与处理;
+
+**Faults**:
+
+`Hard Faults` (系统/模块因此而无法提供服务，即陷入故障直到问题被修复) or
+
+`Soft/Transient Faults` (偶然的/并未造成严重影响的错误，系统/模块并未因此而停止工作，可以在遇到并处理之后再进行问题的修复)
+```
  ||
 \\/
-**Q. 如何提升可用性与可靠性?**
-**A. 减少故障发生的频率和影响时长.**
+```
+**Q. 如何提升可用性与可靠性?** 
+**A. 减少故障发生的频率和影响时长.** 
   **发生频率**: 工程手段去尽量避免 设计、编码上的问题或者 `Bohrbugs` (可复现)，尤其是 hard faults;
     故障发生频率高会导致系统的一个运行周期内的 accomplishment 时长缩短，从而导致可用性/可靠性降低;
     `valid construction`: 提前预防或者解决;
