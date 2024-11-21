@@ -1,1 +1,5 @@
 Welcome to the MyBlog wiki!
+
+https://github.com/alston111111/MyBlog/wiki/InnoDB[MySQL & InnoDB]
+
+https://github.com/alston111111/MyBlog/wiki/Video_Sharing[Video_Sharing]
