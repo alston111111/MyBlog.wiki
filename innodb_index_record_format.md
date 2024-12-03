@@ -1,10 +1,20 @@
 * **InnoDB Index Record Format -- general format, some perspectives**
 ```
+** format framework (3 parts)
+
+|-------------------------> header <-------------------------|--> data <--|
+[field descriptor array(s) | extra bytes (record-level meta) | field data ]
+
+header + data-dictionary ==> each field's offset and length ==> field's data.
+
+** perspectives
+
 old VS. new style
 clustered VS. secondary index
 leaf VS. non-leaf node (page)
 inlined VS. externally stored field
 ```
+
 ![IMG_1529](https://github.com/user-attachments/assets/88b7dd4f-b9da-4db1-8cdc-1fd0858102d8)
 
 * **clustered VS. secondary index records & leaf VS. non-leaf records**
