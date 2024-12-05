@@ -1,4 +1,4 @@
-[video -- Series of ARIES Introductions](https://space.bilibili.com/3546765672319238/channel/seriesdetail?sid=4514899&ctype=0)
+[video -- Series of ARIES Introductions (from first video)](https://www.bilibili.com/video/BV1u9zQYKESW/)
 
 ```
 PS: 这一系列视频涉及若干内容:
