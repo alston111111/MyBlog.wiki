@@ -28,7 +28,9 @@
 
 [**A Brief Overview of ARIES (with video)**](https://github.com/alston111111/MyBlog/wiki/database__TRX__ARIES)
 
-[**videos -- Database Concurrency Control (from first video)**](https://www.bilibili.com/video/BV1wkiXYQEUK/?spm_id_from=333.999.0.0)
+[**videos -- Database Concurrency Control (from first video)**](https://www.bilibili.com/video/BV1wkiXYQEUK/)
+
+[**innodb_trx_lock**](https://github.com/alston111111/MyBlog/wiki/innodb_trx_lock)
 
 **DOING ...**
 
@@ -37,8 +39,6 @@ innodb_B+-tree
 innodb_redo_log_system
 
 innodb_buffer_management
-
-innodb_trx_lock
 
 innodb_trx_manager
 
