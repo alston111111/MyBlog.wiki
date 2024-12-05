@@ -8,3 +8,5 @@ Undo Log is for:
 (2) Transaction-Rollback;
 END.
 ```
+
+Ref: [InnoDB_TRX_MVCC](https://github.com/alston111111/MyBlog/wiki/InnoDB_TRX_MVCC)
