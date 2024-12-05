@@ -1,4 +1,4 @@
-[video -- series of InnoDB index record format (first video)](https://www.bilibili.com/video/BV1kxi9YHE3x/)
+[video -- series of InnoDB index record format (first video)](https://space.bilibili.com/3546765672319238/channel/seriesdetail?sid=4515382&ctype=0)
 
 ***
 
