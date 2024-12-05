@@ -4,7 +4,7 @@
 
 **DONE**
 
-[A-Brief-Overview-of-InnoDB](https://github.com/alston111111/MyBlog/wiki/A-Brief-Overview-of-InnoDB)
+[**A-Brief-Overview-of-InnoDB**](https://github.com/alston111111/MyBlog/wiki/A-Brief-Overview-of-InnoDB)
 
 [database__brief__000](https://github.com/alston111111/MyBlog/wiki/database__brief__000)
 
@@ -14,18 +14,21 @@
 
 [A-Brief-Introduction-of-Transactions](https://github.com/alston111111/MyBlog/wiki/A-Brief-Introduction-of-Transactions)
 
-[InnoDB-Tablespaces-(FSP)](https://github.com/alston111111/MyBlog/wiki/InnoDB-Tablespaces-(FSP))
+[**InnoDB-Tablespaces-(FSP)**](https://github.com/alston111111/MyBlog/wiki/InnoDB-Tablespaces-(FSP))
 
-[My-Understanding-of-Important-LSNs](https://github.com/alston111111/MyBlog/wiki/My-Understanding-of-Important-LSNs)
+[**innodb_index_pages (with video)**](https://github.com/alston111111/MyBlog/wiki/innodb_index_pages)
 
-[InnoDB-TRX-MVCC](https://github.com/alston111111/MyBlog/wiki/InnoDB%E2%80%90TRX%E2%80%90MVCC)
+[**innodb_index_record_format (with video)**](https://github.com/alston111111/MyBlog/wiki/innodb_index_record_format)
 
-[A Brief Overview of ARIES](https://github.com/alston111111/MyBlog/wiki/database__TRX__ARIES)
+[**My-Understanding-of-Important-LSNs (with video)**](https://github.com/alston111111/MyBlog/wiki/My-Understanding-of-Important-LSNs)
 
-[innodb_index_pages](https://github.com/alston111111/MyBlog/wiki/innodb_index_pages)
+[**InnoDB-TRX-MVCC (with video)**](https://github.com/alston111111/MyBlog/wiki/InnoDB_TRX_MVCC)
 
-[innodb_index_record_format](https://github.com/alston111111/MyBlog/wiki/innodb_index_record_format)
+[**innodb_undo_log (with video)**](https://github.com/alston111111/MyBlog/wiki/InnoDB_Undo_Log)
 
+[**A Brief Overview of ARIES (with video)**](https://github.com/alston111111/MyBlog/wiki/database__TRX__ARIES)
+
+[**videos -- Database Concurrency Control (from first video)**](https://www.bilibili.com/video/BV1wkiXYQEUK/?spm_id_from=333.999.0.0)
 
 **DOING ...**
 
@@ -36,8 +39,6 @@ innodb_redo_log_system
 innodb_buffer_management
 
 innodb_trx_lock
-
-innodb_undo_log
 
 innodb_trx_manager
 
