@@ -1,3 +1,7 @@
+[video -- series of InnoDB index record format (first video)](https://www.bilibili.com/video/BV1kxi9YHE3x/)
+
+***
+
 * **InnoDB Index Record Format -- general format, some perspectives**
 ```
 ** format framework (3 parts)
