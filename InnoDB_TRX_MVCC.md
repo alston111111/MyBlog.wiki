@@ -1,3 +1,6 @@
+[video -- MVCC simple Introduction](https://www.bilibili.com/video/BV1wkiXYQE1M/?spm_id_from=333.999.0.0)
+
+***
 
 ![pic__innodb_trx_mvcc](https://github.com/user-attachments/assets/5fa71ca7-2197-4a61-9db4-3f4a4e0f74e6)
 
