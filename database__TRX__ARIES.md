@@ -1,3 +1,15 @@
+[video -- Series of ARIES Introductions](https://space.bilibili.com/3546765672319238/channel/seriesdetail?sid=4514899&ctype=0)
+
+```
+PS: 这一系列视频涉及若干内容:
+. ARIES Recovery算法: Recovery 相关的问题路径;
+. Failure & Recovery, Buffer Management Policies, Logging 这些话题之间的逻辑关联;
+. DBMS (Database Management System) model: 以不同视角看待数据库系统;
+. ARIES Recovery Algorithm -- WAL-based ==> Redo(page-level)-Recovery + Undo(trx-level)-Recovery;
+  (作为现代单机版数据库所遵循的恢复算法，最后一个视频中的介绍稍显简单，是暂时不花太大篇幅去详细描述伪代码的算法了，但是基本步骤和每个步骤的思想是可以了解的.)
+. ARIES-based (WAL) LSNs: DBMS 中的重要点位; (具有一定普适性，包括 MySQL-InnoDB 等系统; QDB 由于是内存库可能会稍有区别)
+```
+
 ```
 ################################################################
 #### AREIS protocol
