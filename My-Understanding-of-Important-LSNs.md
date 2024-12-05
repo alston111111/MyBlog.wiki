@@ -1,3 +1,6 @@
+[video -- Important LSNs based on ARIES](https://www.bilibili.com/video/BV1BSzUY3EgX/)
+
+***
 
 ![recover__redo_log_LSNs__model](https://github.com/user-attachments/assets/eae362a4-7969-4c07-b466-ba72321203eb)
 
