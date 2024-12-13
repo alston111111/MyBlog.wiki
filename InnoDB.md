@@ -1,7 +1,8 @@
 1. This is my understanding of InnoDB (A MySQL Storage Engine which is schematic & transactional, but not relational);
 2. 中英文混杂: 随手写、图方便;
 3. textfile OR markdown at present;
-4. 附带部分视频;
+4. 附带部分视频;\
+example: [ARIES -- Buffer Management Policies ](https://www.bilibili.com/video/BV1Vgi2YJEth/?spm_id_from=333.999.0.0)
 
 **DONE**
 
