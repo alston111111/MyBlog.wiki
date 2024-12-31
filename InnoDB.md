@@ -24,24 +24,24 @@ example: [ARIES -- Buffer Management Policies ](https://www.bilibili.com/video/B
 
 [**My-Understanding-of-Important-LSNs (with video)**](https://github.com/alston111111/MyBlog/wiki/My-Understanding-of-Important-LSNs)
 
-[**InnoDB-TRX-MVCC (with video)**](https://github.com/alston111111/MyBlog/wiki/InnoDB_TRX_MVCC)
-
-[**innodb_undo_log (with video)**](https://github.com/alston111111/MyBlog/wiki/InnoDB_Undo_Log)
-
 [**A Brief Overview of ARIES (with video)**](https://github.com/alston111111/MyBlog/wiki/database__TRX__ARIES)
+
+[**InnoDB-TRX-MVCC (with video)**](https://github.com/alston111111/MyBlog/wiki/InnoDB_TRX_MVCC)
 
 [**videos -- Database Concurrency Control (from first video)**](https://www.bilibili.com/video/BV1wkiXYQEUK/)
 
-[**innodb_trx_lock**](https://github.com/alston111111/MyBlog/wiki/innodb_trx_lock)
-
 **DOING ...**
 
-innodb_B+-tree
+[**innodb_B+-tree**](https://github.com/alston111111/MyBlog/wiki/innodb_btree)
 
-innodb_redo_log_system
+[**innodb_redo_log_system**](https://github.com/alston111111/MyBlog/wiki/innodb_redo_log_system)
 
 innodb_buffer_management
 
 innodb_trx_manager
+
+[**innodb_trx_lock**](https://github.com/alston111111/MyBlog/wiki/innodb_trx_lock)
+
+[**innodb_undo_log (with video)**](https://github.com/alston111111/MyBlog/wiki/InnoDB_Undo_Log)
 
 innodb_trx_purge
